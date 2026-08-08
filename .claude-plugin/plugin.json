@@ -6,6 +6,9 @@
     "name": "Guz",
     "email": "guzmachine@gmail.com"
   },
+  "license": "MIT",
+  "homepage": "https://github.com/Guz007/claude-code-os-plugin",
+  "repository": "https://github.com/Guz007/claude-code-os-plugin",
   "keywords": [
     "claude-code",
     "memory",
