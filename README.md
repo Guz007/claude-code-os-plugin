@@ -7,14 +7,14 @@ Free wedge: 6 skills + 3 commands.
 ## Install
 
 ```
-/plugin marketplace add guzmachine/claude-code-os-plugin
+/plugin marketplace add Guz007/claude-code-os-plugin
 /plugin install claude-code-os@claude-code-os
 ```
 
 Or clone and point at the local path:
 
 ```bash
-git clone https://github.com/guzmachine/claude-code-os-plugin
+git clone https://github.com/Guz007/claude-code-os-plugin
 ```
 
 ```
@@ -48,10 +48,6 @@ Claude loads these automatically when the situation matches.
 2. **Approval gates on anything persistent.** One bad auto-written memory entry becomes a permanent behavioral constraint.
 3. **Specificity or drop it.** A security finding with no exploit narrative is noise. A convention with no example is aspiration.
 4. **Pointers over content.** Files loaded every session must stay lean.
-
-## Full Library
-
-The paid tier adds the strategic prompt library (equity research, negotiation, positioning, content strategy, quant architecture), the Obsidian wiki system and templates, and ongoing updates: https://guzmachine.gumroad.com
 
 ## License
 
