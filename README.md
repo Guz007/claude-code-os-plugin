@@ -49,6 +49,15 @@ Claude loads these automatically when the situation matches.
 3. **Specificity or drop it.** A security finding with no exploit narrative is noise. A convention with no example is aspiration.
 4. **Pointers over content.** Files loaded every session must stay lean.
 
+## Full Library
+
+This plugin is the free subset. The complete Claude Code OS:
+
+- [Starter Kit — $29](https://guzmancer0.gumroad.com/l/claude-code-os) — the full framework and prompt library
+- [Wiki + Prompts — $79](https://guzmancer0.gumroad.com/l/cco-wiki-prompts) — Karpathy-pattern knowledge wiki plus 50+ prompts
+- [Setup Audit — $297](https://guzmancer0.gumroad.com/l/cco-audit) — 60 minutes on your actual repo and CLAUDE.md
+- [Install — $1,497](https://guzmancer0.gumroad.com/l/cco-install) — one week, async, your stack
+
 ## License
 
 MIT
