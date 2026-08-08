@@ -1,0 +1,14 @@
+{
+  "name": "claude-code-os",
+  "owner": {
+    "name": "Guz",
+    "email": "guzmachine@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "claude-code-os",
+      "source": "./",
+      "description": "Free wedge: 6 context-engineering skills + 3 review/learning commands from Claude Code OS."
+    }
+  ]
+}

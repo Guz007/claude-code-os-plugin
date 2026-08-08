@@ -1,0 +1,58 @@
+# Claude Code OS
+
+Context engineering discipline for Claude Code, packaged as a plugin. Built and used daily on Windows 11 + Git Bash — the platform most agentic-coding content ignores.
+
+Free wedge: 6 skills + 3 commands.
+
+## Install
+
+```
+/plugin marketplace add guzmachine/claude-code-os-plugin
+/plugin install claude-code-os@claude-code-os
+```
+
+Or clone and point at the local path:
+
+```bash
+git clone https://github.com/guzmachine/claude-code-os-plugin
+```
+
+```
+/plugin marketplace add ./claude-code-os-plugin
+```
+
+## Skills (model-invoked)
+
+Claude loads these automatically when the situation matches.
+
+| Skill | Triggers when |
+|-------|---------------|
+| `claude-md-bootstrap` | A repo has no CLAUDE.md, or the existing one has drifted from the code |
+| `memory-bootstrap` | Starting on an unfamiliar repo; `memory/` is empty |
+| `memory-hygiene` | End of session, weekly cadence, or memory files have gone stale and contradictory |
+| `adversarial-review` | A plan needs breaking before reality breaks it |
+| `rtk-discipline` | Build/test/git loops are flooding context with noise |
+| `skill-authoring` | A repeated prompt should become a real skill |
+
+## Commands (user-invoked)
+
+| Command | Does |
+|---------|------|
+| `/security-review <path or PR#>` | Adversarial audit — attack surface, taint trace, exploit narratives. Findings without a working narrative get dropped. |
+| `/pr-review <PR#> [--verbose]` | First-pass PR review against *your* conventions, not generic best practices. Never posts without approval. |
+| `/feynman <topic> [mode]` | Seven learning drills: explain, first-principles, recall, schedule, compress, plan, weakness. |
+
+## Design Principles
+
+1. **Destructive before additive.** Memory and instruction files rot by accumulation. Every maintenance pass prunes before it appends.
+2. **Approval gates on anything persistent.** One bad auto-written memory entry becomes a permanent behavioral constraint.
+3. **Specificity or drop it.** A security finding with no exploit narrative is noise. A convention with no example is aspiration.
+4. **Pointers over content.** Files loaded every session must stay lean.
+
+## Full Library
+
+The paid tier adds the strategic prompt library (equity research, negotiation, positioning, content strategy, quant architecture), the Obsidian wiki system and templates, and ongoing updates: https://guzmachine.gumroad.com
+
+## License
+
+MIT
