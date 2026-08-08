@@ -4,6 +4,30 @@ Context engineering discipline for Claude Code, packaged as a plugin. Built and 
 
 Free wedge: 6 skills + 3 commands.
 
+## The problem
+
+Claude Code gets worse the longer you use it, and the reason is boring: the
+files it reads every session grow monotonically. A `CLAUDE.md` written in month
+one still asserts things that stopped being true in month two. `memory/`
+accumulates entries that contradict each other and nothing ever deletes one.
+Build output floods the context window until the actual task is a rounding
+error.
+
+None of that is a model problem. It's a maintenance problem, and it has the same
+shape as any other codebase rot: additive by default, destructive only on
+purpose.
+
+This plugin is the maintenance pass, automated.
+
+## What changes
+
+- Instruction and memory files get **pruned before they get appended to** — every
+  hygiene run deletes stale and contradictory entries first.
+- New repos get a `CLAUDE.md` derived from what the code actually does, not from
+  what you meant to build.
+- Reviews produce findings with working exploit narratives, or produce nothing.
+- Build/test/git loops stop eating 60–90% of your context window.
+
 ## Install
 
 ```
